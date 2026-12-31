@@ -16773,6 +16773,18 @@
 		(layer "Edge.Cuts")
 		(uuid "3606790a-71ce-42d1-8a22-9266aba709b6")
 	)
+	(gr_text "PCBWay"
+		(at 196 121 0)
+		(layer "F.SilkS")
+		(uuid "2ce032a5-302a-4df3-836b-856fe38849bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
 	(segment
 		(start 274.876422 94.123578)
 		(end 273.376422 94.123578)
